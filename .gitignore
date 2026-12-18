@@ -1,0 +1,23 @@
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# --- local env & secrets ---
+.env
+.env.*
+
+# --- logs & temp ---
+*.log
+*.tmp
+*.bak
+
+# --- local agent / scratch output ---
+.claude/
+.cursor/
+.aider*
+.auto_dev/
+handoffs/
+tool-results/
