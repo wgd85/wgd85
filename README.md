@@ -61,3 +61,8 @@ Independent web apps and utilities currently developed & maintained in private r
 <p align="center">
   <sub>South Korea &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; DCO 1.1 (<code>git commit -s</code>)</sub>
 </p>
+
+### Latest Architecture Milestone — RFC-001 (v2)
+- **Dual-Mode UX & 4-Stage Themes (`Sysruna/ereon v1.3.0`)**: Single-timeline (`minimal-assistant`) + split/classic messenger (`classic-messenger`, `retro-buddy`) over one headless store.
+- **Cross-Room Share Guard (`v0.3.0` wire schemas)**: Locked across all 19 code/spec repos (`syncdok`, `memseal`, `vestmd`, `knokup`, `brefin`, `sigpass` `v0.3.0`; `rolemd v1.2.0`).
+- Spec: [`Sysruna/.github/docs/RFC-001-DUAL-MODE-UX.md`](https://github.com/Sysruna/.github/blob/main/docs/RFC-001-DUAL-MODE-UX.md)
